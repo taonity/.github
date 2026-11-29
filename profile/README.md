@@ -12,3 +12,5 @@ My apps:
 My environment - [taonity/prodenv](https://github.com/taonity/prodenv)
 
 You can see all other tools in the organization's repositories.
+
+![Taonity spell circle](./taonity_circle.gif)
